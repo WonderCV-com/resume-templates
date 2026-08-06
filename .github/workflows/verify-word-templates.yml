@@ -21,5 +21,7 @@ jobs:
         run: node scripts/word/audit-docx-branding.mjs
       - name: Regenerate Word template index and Pages
         run: node scripts/word/generate-index.mjs
+      - name: Audit Pages links
+        run: node scripts/word/audit-pages-links.mjs
       - name: Check generated files
         run: git diff --exit-code -- WORD_TEMPLATE_INDEX.md docs
