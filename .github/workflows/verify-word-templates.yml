@@ -23,5 +23,9 @@ jobs:
         run: node scripts/word/generate-index.mjs
       - name: Audit Pages links
         run: node scripts/word/audit-pages-links.mjs
+      - name: Verify featured release bundle
+        run: |
+          unzip -tq dist/wondercv-word-resume-templates-2026-08-featured.zip
+          node scripts/word/audit-release-bundle.mjs
       - name: Check generated files
         run: git diff --exit-code -- WORD_TEMPLATE_INDEX.md docs
