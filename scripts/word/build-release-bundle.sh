@@ -28,6 +28,6 @@ if [[ ${#files[@]} -eq 0 ]]; then
 fi
 
 rm -f "$output"
-(cd "$root" && zip -q -9 "$output" README.md LICENSE WORD_TEMPLATE_INDEX.md "${files[@]}")
+(cd "$root" && bsdtar --format zip -cf "$output" README.md LICENSE WORD_TEMPLATE_INDEX.md "${files[@]}")
 unzip -tq "$output"
 echo "$output"
