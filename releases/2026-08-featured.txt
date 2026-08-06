@@ -1,0 +1,16 @@
+word-templates/files/01-single-page/单页077-双栏.docx
+word-templates/files/02-two-page/双页简历模板1.docx
+word-templates/files/03-three-page/三页126-封面+内容+自荐信.docx
+word-templates/files/04-four-page/四页019-封面+内容+自荐信.docx
+word-templates/files/05-table/单页表格简历33.docx
+word-templates/files/06-table-two-page/两页表格简历04.docx
+word-templates/files/07-english/英文简历-四页03.docx
+word-templates/files/08-industry/护士、护理-四页10.docx
+word-templates/files/09-professional/应聘广告公司传媒策划类模板.docx
+word-templates/files/10-other-styles/莫兰迪风简历27.docx
+word-templates/files/11-xiaohongshu/小红书爆款单页简历模板1.docx
+word-templates/files/12-postgraduate-interview/复试单页005.docx
+word-templates/files/13-literary-fresh/文艺单页07.docx
+word-templates/files/14-bright/活泼单页07.docx
+word-templates/files/15-elegant/简约单页22.docx
+word-templates/files/16-cover-letters/求职自荐信模板02.docx

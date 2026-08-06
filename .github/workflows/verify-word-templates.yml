@@ -1,0 +1,25 @@
+name: Verify Word templates
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Audit DOCX branding
+        run: node scripts/word/audit-docx-branding.mjs
+      - name: Regenerate Word template index and Pages
+        run: node scripts/word/generate-index.mjs
+      - name: Check generated files
+        run: git diff --exit-code -- WORD_TEMPLATE_INDEX.md docs
