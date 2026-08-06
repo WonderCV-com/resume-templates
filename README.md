@@ -14,18 +14,30 @@
 
 ---
 
+## Word 简历模板免费下载
+
+仓库新增了可直接下载和编辑的 Word 简历模板，覆盖单页、双页、多页、表格、英文、行业和研究生复试等场景。
+
+- [查看 Word 模板完整索引](./WORD_TEMPLATE_INDEX.md)
+- [打开可视化模板预览](https://wondercv-com.github.io/resume-templates/word-templates/)
+- [使用 WonderCV 在线简历模板](https://www.wondercv.com/jianlimoban/?utm_source=github&utm_medium=referral&utm_campaign=word_resume_templates&utm_content=repository_readme)
+
+Word 模板均为 `.docx` 格式，可使用 Microsoft Word 或 WPS 编辑。正式投递前请替换示例信息，并检查导出 PDF 后的排版。
+
+---
+
 ## 🤖 什么是 ATS 友好简历？
 
 ATS（Applicant Tracking System，简历筛选系统）是企业用于自动过滤简历的软件。
 **不友好的格式**（如表格嵌套、图片文字、特殊字符）会让你的简历在 AI 初筛时直接被过滤。
 
-本仓库所有模板均经过 ATS 解析��试，确保关键词可被正确提取。
+本仓库所有在线模板均经过 ATS 解析测试，确保关键词可被正确提取。
 
 ---
 
 ## 📋 模板目录
 
-| 模板名称 | 适用岗位 | 使用人数 | ���作 |
+| 模板名称 | 适用岗位 | 使用人数 | 操作 |
 |----------|----------|----------|------|
 | [应届生通用简历模板](templates/d9d0ec05a0515f93/README.md) | 应届生简历模板、实习 | 975,639 | [使用](https://www.wondercv.com/jianlimoban/d9d0ec05a0515f93.html) |
 | [社会招聘通用简历模板](templates/041f5a2d7961a92f/README.md) | 社招简历、简历范文 | 891,253 | [使用](https://www.wondercv.com/jianlimoban/041f5a2d7961a92f.html) |
@@ -162,7 +174,7 @@ ATS（Applicant Tracking System，简历筛选系统）是企业用于自动过�
 | [天津大学大学生简历模板](templates/a6ad7a4f2bac282a/README.md) | 校招、实习 | 789,123 | [使用](https://www.wondercv.com/jianlimoban/a6ad7a4f2bac282a.html) |
 | [HRBP跨领域求职简历模板](templates/bb88a04ecba844dc/README.md) | 社招简历、跳槽简历 | 789,123 | [使用](https://www.wondercv.com/jianlimoban/bb88a04ecba844dc.html) |
 | [传统行业数字化求职简历模板](templates/ffa58cdba25c1488/README.md) | 社招简历、跳槽简历 | 789,123 | [使用](https://www.wondercv.com/jianlimoban/ffa58cdba25c1488.html) |
-> 查看全部模板请访问：[wondercv.com/template](https://wondercv.com/template)
+> 查看全部模板请访问：[WonderCV 简历模板](https://www.wondercv.com/jianlimoban/?utm_source=github&utm_medium=referral&utm_campaign=resume_templates&utm_content=repository_all_templates)
 
 ---
 
